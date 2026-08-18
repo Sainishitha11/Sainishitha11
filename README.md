@@ -6,7 +6,6 @@
 <p align="center">
   <a href="https://linkedin.com/in/sainishitha-kamma"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:sainishithakamma@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
 ---
@@ -78,15 +77,6 @@
 | **[BioMask Sentinel](https://github.com/Sainishitha11)** | `FastAPI` `Next.js` `TypeScript` `DeepFace` `OpenCV` | Real-time identity verification and automated OCR-based PII redaction and facial similarity verification. |
 | **[AI Medical Report Analyzer](https://github.com/Sainishitha11)** | `Next.js` `Groq API` `LlamaParse` `OpenAI` | Multi-stage inference system extracting structured insights from complex medical PDFs and images into simplified clinical summaries. |
 | **[Food Demand Forecasting](https://github.com/Sainishitha11)** | `Python` `XGBoost` `Pandas` `Statsmodels` | Time-series forecasting pipeline across 456K+ records, 77 centers, and 51 SKUs, achieving **43.9% MAPE**. |
-
----
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sainishitha11&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sainishitha11&layout=compact&theme=tokyonight&hide_border=true" width="45%" />
-</p>
 
 ---
 
